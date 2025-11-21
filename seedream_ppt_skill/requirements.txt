@@ -1,0 +1,14 @@
+# Seedream 4 PPT Generator - Python 依赖库
+
+# HTTP 请求库
+requests>=2.31.0
+
+# 可选：如果需要生成 PPTX 格式（推荐 HTML 格式）
+python-pptx>=0.6.21
+Pillow>=10.0.0
+
+# 可选：如果使用 Jinja2 模板引擎（当前使用简单字符串替换）
+jinja2>=3.1.2
+
+# 可选：进度条显示（用于调试）
+tqdm>=4.66.0
